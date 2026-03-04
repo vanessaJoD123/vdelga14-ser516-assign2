@@ -33,4 +33,12 @@ public class GreeterTest {
     //     assertEquals("Good day, Alice.", result);
     // }
     // -------------------------------------------------------
+
+    @Test
+    void testGreetLoud() {
+         String result = greeter.greetLoud("Alice");
+         System.out.println("testGreetLoud -> Expected: 'HELLO, ALICE!'  Got: '" + result + "'");
+         assertEquals("HELLO, ALICE!", result);
+     }
+
 }
